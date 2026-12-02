@@ -1,0 +1,66 @@
+
+1. The funnel
+----------------------------------------------------------
+stage          reached   pct_of_leads   pct_of_previous
+Lead created   40000     100.0          None           
+Contacted      27487     68.7           68.7           
+Triaged        16063     40.2           58.4           
+Booked         8952      22.4           55.7           
+Attended       7428      18.6           83.0           
+Paid           6978      17.4           93.9           
+
+2. How much of it can be attributed at all
+-----------------------------------------------------------------
+attribution          leads   pct_of_leads   paid   pct_of_paid
+Source recorded      33455   83.6           6803   97.5       
+No source recorded   6545    16.4           175    2.5        
+
+3. The channel league table, as reported
+----------------------------------------------------
+reported_source   leads   paid   lead_to_paid_pct
+Referral          1945    1020   52.44           
+Organic Search    5213    1612   30.92           
+Email Campaign    1432    351    24.51           
+Google AdWords    8373    2051   24.5            
+Direct            7734    1702   22.01           
+(not recorded)    6545    175    2.67            
+Webinar           8758    67     0.77            
+
+4. The same table on the true channel
+--------------------------------------------------------
+true_channel          leads   paid   lead_to_paid_pct
+Referral              2007    1058   52.72           
+Paid search, Bing     1595    624    39.12           
+Organic search        5515    1705   30.92           
+Email                 7616    1879   24.67           
+Paid search, Google   6778    1427   21.05           
+Direct                1550    174    11.23           
+Webinar               14939   111    0.74            
+
+5. What each reported value is made of
+-------------------------------------------------------------------------
+reported_source   true_channel          leads   pct_of_reported_source
+(not recorded)    Webinar               6181    94.4                  
+(not recorded)    Organic search        302     4.6                   
+(not recorded)    Referral              62      0.9                   
+Direct            Email                 6184    80.0                  
+Direct            Direct                1550    20.0                  
+Email Campaign    Email                 1432    100.0                 
+Google AdWords    Paid search, Google   6778    81.0                  
+Google AdWords    Paid search, Bing     1595    19.0                  
+Organic Search    Organic search        5213    100.0                 
+Referral          Referral              1945    100.0                 
+Webinar           Webinar               8758    100.0                 
+
+6. Volume and conversion, actual against reported
+-----------------------------------------------------------------------------------
+true_channel          true_leads   actual_pct   reported_as_pct   pct_points_out
+Paid search, Bing     1595         39.12        24.5              14.62         
+Direct                1550         11.23        22.01             -10.78        
+Paid search, Google   6778         21.05        24.5              -3.45         
+Email                 7616         24.67        22.48             2.19          
+Referral              2007         52.72        50.9              1.81          
+Organic search        5515         30.92        29.37             1.54          
+Webinar               14939        0.74         1.56              -0.81         
+
+charts written to /home/claude/projects/lead-funnel-attribution/charts
